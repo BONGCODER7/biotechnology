@@ -1,0 +1,6 @@
+rank	accession	organism	protein	raw_score	identity_pct	query_coverage_pct	interpretation	entry_url
+1	P02145	Pan troglodytes	Myoglobin	804	99.35	100.00	Closest by raw score. A single Q117H substitution distinguishes the chimpanzee sequence across the complete query.	https://www.uniprot.org/uniprotkb/P02145/entry
+2	P62734	Hylobates agilis	Myoglobin	803	99.35	100.00	The agile gibbon sequence differs only at G24S. Its equal score with the siamang leaves the two species indistinguishable by this alignment.	https://www.uniprot.org/uniprotkb/P62734/entry
+3	P62735	Symphalangus syndactylus	Myoglobin	803	99.35	100.00	The siamang has the same G24S change as the agile gibbon. Its third-place position reflects accession ordering within a score tie.	https://www.uniprot.org/uniprotkb/P62735/entry
+4	P02147	Gorilla beringei	Myoglobin	801	99.35	100.00	The eastern gorilla sequence has one change, P23S. It matches as many residues as the chimpanzee sequence but receives a lower BLOSUM62 score.	https://www.uniprot.org/uniprotkb/P02147/entry
+5	P02148	Pongo pygmaeus	Myoglobin	793	98.70	100.00	Two substitutions, G24S and C111S, explain the slightly lower identity in the Bornean orangutan. The alignment still spans the complete protein.	https://www.uniprot.org/uniprotkb/P02148/entry

@@ -1,0 +1,251 @@
+rank	accession	protein	organism	gene	raw_score	identical	alignment_columns	identity_pct	query_coverage_pct	query_start	query_end
+1	P02145	Myoglobin	Pan troglodytes	MB	804	153	154	99.35	100.00	1	154
+2	P62734	Myoglobin	Hylobates agilis	MB	803	153	154	99.35	100.00	1	154
+3	P62735	Myoglobin	Symphalangus syndactylus	MB	803	153	154	99.35	100.00	1	154
+4	P02147	Myoglobin	Gorilla beringei	MB	801	153	154	99.35	100.00	1	154
+5	P02148	Myoglobin	Pongo pygmaeus	MB	793	152	154	98.70	100.00	1	154
+6	P68084	Myoglobin	Papio anubis	MB	773	148	154	96.10	100.00	1	154
+7	P68085	Myoglobin	Semnopithecus entellus	MB	773	148	154	96.10	100.00	1	154
+8	P68086	Myoglobin	Erythrocebus patas	MB	773	148	154	96.10	100.00	1	154
+9	P02150	Myoglobin	Macaca fascicularis	MB	769	147	154	95.45	100.00	1	154
+10	P02163	Myoglobin	Rousettus aegyptiacus	MB	762	145	154	94.16	100.00	1	154
+11	P02189	Myoglobin	Sus scrofa	MB	758	144	154	93.51	100.00	1	154
+12	P14396	Myoglobin	Castor fiber	MB	747	139	154	90.26	100.00	1	154
+13	P02152	Myoglobin	Callithrix jacchus	MB	745	140	154	90.91	100.00	1	154
+14	P02151	Myoglobin	Aotus trivirgatus	MB	744	139	154	90.26	100.00	1	154
+15	P02153	Myoglobin	Sapajus apella	MB	741	140	154	90.91	100.00	1	154
+16	P02165	Myoglobin	Tupaia glis	MB	741	141	154	91.56	100.00	1	154
+17	P11343	Myoglobin	Lutra lutra	MB	741	140	154	90.91	100.00	1	154
+18	P02164	Myoglobin	Orycteropus afer	MB	736	139	154	90.26	100.00	1	154
+19	P02154	Myoglobin	Lagothrix lagotricha	MB	733	138	154	89.61	100.00	1	154
+20	P02193	Myoglobin	Didelphis virginiana	MB	733	139	154	90.26	100.00	1	154
+21	P02171	Myoglobin	Ochotona princeps	MB	731	139	154	90.26	100.00	1	154
+22	P20856	Myoglobin	Ctenodactylus gundi	MB	731	139	154	90.26	100.00	1	154
+23	P02155	Myoglobin	Saimiri sciureus	MB	730	137	154	88.96	100.00	1	154
+24	P02181	Myoglobin	Inia geoffrensis	MB	729	136	154	88.31	100.00	1	154
+25	P02166	Myoglobin	Perodicticus potto edwarsi	MB	728	138	154	89.61	100.00	1	154
+26	P02156	Myoglobin	Erinaceus europaeus	MB	727	138	154	89.61	100.00	1	154
+27	P04249	Myoglobin	Proechimys guairae	MB	727	137	154	88.96	100.00	1	154
+28	P02161	Myoglobin	Zalophus californianus	MB	725	135	154	87.66	100.00	1	154
+29	P04248	Myoglobin	Nannospalax ehrenbergi	MB	725	137	154	88.96	100.00	1	154
+30	P04250	Myoglobin	Lagostomus maximus	MB	725	137	154	88.96	100.00	1	154
+31	P02157	Myoglobin	Meles meles	MB	723	137	154	88.96	100.00	1	154
+32	R9RZK8	Myoglobin	Balaena mysticetus	MB	723	135	154	87.66	100.00	1	154
+33	C0HJQ9	Myoglobin	Hystrix cristata	MB	722	137	154	88.96	100.00	1	154
+34	P68082	Myoglobin	Equus caballus	MB	720	136	154	88.31	100.00	1	154
+35	P68083	Myoglobin	Equus quagga burchellii	MB	720	136	154	88.31	100.00	1	154
+36	Q6PL31	Myoglobin	Ochotona curzoniae	MB	720	137	154	88.96	100.00	1	154
+37	P02170	Myoglobin	Oryctolagus cuniculus	MB	719	138	154	89.61	100.00	1	154
+38	P68277	Myoglobin	Phocoenoides dalli dalli	MB	719	134	154	87.01	100.00	1	154
+39	P68278	Myoglobin	Phocoena phocoena	MB	719	134	154	87.01	100.00	1	154
+40	C0HKB7	Myoglobin	Sciurus vulgaris	MB	716	138	154	89.61	100.00	1	154
+41	P02174	Myoglobin	Globicephala melas	MB	716	133	154	86.36	100.00	1	154
+42	P32428	Myoglobin	Ondatra zibethicus	MB	715	132	154	85.71	100.00	1	154
+43	P68276	Myoglobin	Delphinus delphis	MB	714	133	154	86.36	100.00	1	154
+44	P68279	Myoglobin	Tursiops truncatus	MB	714	133	154	86.36	100.00	1	154
+45	Q0KIY3	Myoglobin	Peponocephala electra	MB	714	132	154	85.71	100.00	1	154
+46	P02173	Myoglobin	Orcinus orca	MB	713	132	154	85.71	100.00	1	154
+47	P02177	Myoglobin	Eschrichtius robustus	MB	710	132	154	85.71	100.00	1	154
+48	Q0KIY1	Myoglobin	Balaenoptera borealis	MB	710	132	154	85.71	100.00	1	154
+49	Q0KIY2	Myoglobin	Balaenoptera edeni	MB	710	132	154	85.71	100.00	1	154
+50	P02167	Myoglobin	Nycticebus coucang	MB	708	135	154	87.66	100.00	1	154
+51	P02183	Myoglobin	Mesoplodon carlhubbsi	MB	708	133	154	86.36	100.00	1	154
+52	Q0KIY0	Myoglobin	Mesoplodon stejnegeri	MB	708	133	154	86.36	100.00	1	154
+53	P02169	Myoglobin	Lepilemur mustelinus	MB	706	132	154	85.71	100.00	1	154
+54	P02160	Myoglobin	Vulpes chama	MB	705	132	154	85.71	100.00	1	154
+55	P02178	Myoglobin	Megaptera novaeangliae	MB	704	131	154	85.06	100.00	1	154
+56	P63113	Myoglobin	Canis lupus familiaris	MB	703	131	154	85.06	100.00	1	154
+57	P63114	Myoglobin	Otocyon megalotis	MB	703	131	154	85.06	100.00	1	154
+58	P02194	Myoglobin	Osphranter rufus	MB	702	132	154	85.71	100.00	1	154
+59	Q0KIY9	Myoglobin	Indopacetus pacificus	MB	702	132	154	85.71	100.00	1	154
+60	P02185	Myoglobin	Physeter macrocephalus	MB	701	130	154	84.42	100.00	1	154
+61	P02159	Myoglobin	Lycaon pictus	MB	700	130	154	84.42	100.00	1	154
+62	P02182	Myoglobin	Ziphius cavirostris	MB	699	131	154	85.06	100.00	1	154
+63	C0HJR0	Myoglobin	Rangifer tarandus	MB	698	132	154	85.71	100.00	1	154
+64	P02186	Myoglobin	Elephas maximus	MB	698	130	154	84.42	100.00	1	154
+65	P02190	Myoglobin	Ovis aries	MB	698	132	154	85.71	100.00	1	154
+66	P68080	Myoglobin	Phoca vitulina	MB	697	130	154	84.42	100.00	1	154
+67	P68081	Myoglobin	Halichoerus grypus	MB	697	130	154	84.42	100.00	1	154
+68	P02179	Myoglobin	Balaenoptera acutorostrata	MB	695	129	154	83.77	100.00	1	154
+69	P02187	Myoglobin	Loxodonta africana	MB	694	130	154	84.42	100.00	1	154
+70	P02168	Myoglobin	Otolemur crassicaudatus	MB	693	131	154	85.06	100.00	1	154
+71	P02191	Myoglobin	Cervus elaphus	MB	693	131	154	85.06	100.00	1	154
+72	P02184	Myoglobin	Kogia sima	MB	692	130	154	84.42	100.00	1	154
+73	Q0KIY5	Myoglobin	Kogia breviceps	MB	692	130	154	84.42	100.00	1	154
+74	P02180	Myoglobin	Balaenoptera physalus	MB	690	128	154	83.12	100.00	1	154
+75	P02192	Myoglobin	Bos taurus	MB	687	130	154	84.42	100.00	1	154
+76	P86873	Myoglobin	Bison bison	MB	687	130	154	84.42	100.00	1	154
+77	Q2MJN4	Myoglobin	Bos grunniens	MB	687	130	154	84.42	100.00	1	154
+78	B7U9B5	Myoglobin	Capra hircus	MB	685	130	154	84.42	100.00	1	154
+79	P04247	Myoglobin	Mus musculus	Mb	678	129	154	83.77	100.00	1	154
+80	P84997	Myoglobin	Bubalus bubalis	MB	678	128	154	83.12	100.00	1	154
+81	Q9QZ76	Myoglobin	Rattus norvegicus	Mb	678	128	154	83.12	100.00	1	154
+82	P02196	Myoglobin	Ornithorhynchus anatinus	MB	676	129	154	83.77	100.00	1	154
+83	P02195	Myoglobin	Tachyglossus aculeatus aculeatus	MB	675	129	154	83.77	100.00	1	154
+84	P30562	Myoglobin	Pusa sibirica	MB	674	127	154	82.47	100.00	1	154
+85	P83682	Myoglobin	Delphinapterus leucas	MB	657	125	154	81.17	100.00	1	154
+86	Q7M3C1	Myoglobin (Fragment)	Ailuropoda melanoleuca	MB	352	83	153	54.25	99.35	2	154
+87	P02093	Hemoglobin subunit beta	Ondatra zibethicus	HBB	157	42	134	31.34	87.01	3	136
+88	P02111	Hemoglobin subunit beta	Ornithorhynchus anatinus	HBB	150	43	132	32.58	85.71	3	134
+89	P02059	Hemoglobin subunit beta	Erinaceus europaeus	HBB	149	42	145	28.97	94.16	3	147
+90	P02110	Hemoglobin subunit beta	Tachyglossus aculeatus aculeatus	HBB	146	42	145	28.97	94.16	3	147
+91	P01946	Hemoglobin subunit alpha-1/2	Rattus norvegicus	Hba1	145	44	151	29.14	96.10	1	148
+92	P08853	Hemoglobin subunit beta	Marmota marmota marmota	HBB	145	43	146	29.45	94.16	3	147
+93	P02094	Hemoglobin subunit beta	Mesocricetus auratus	HBB	144	43	145	29.66	94.16	3	147
+94	P02095	Hemoglobin subunit beta	Cavia porcellus	HBB	141	40	145	27.59	94.16	3	147
+95	P09421	Hemoglobin subunit beta	Spermophilus citellus	HBB	141	41	145	28.28	94.16	3	147
+96	P18707	Hemoglobin subunit beta	Mesocricetus brandti	HBB	140	43	145	29.66	94.16	3	147
+97	P02108	Hemoglobin subunit beta	Potorous tridactylus	HBB	139	41	145	28.28	94.16	3	147
+98	Q9TS35	Hemoglobin subunit alpha-1	Hylobates lar	HBA1	136	40	148	27.03	96.10	1	148
+99	P02067	Hemoglobin subunit beta	Sus scrofa	HBB	135	40	145	27.59	94.16	3	147
+100	P02060	Hemoglobin subunit beta	Suncus murinus	HBB	133	41	145	28.28	94.16	3	147
+101	P02086	Hemoglobin subunit beta	Procavia capensis habessinica	HBB	133	38	145	26.21	94.16	3	147
+102	P02092	Hemoglobin subunit beta	Microtus xanthognathus	HBB	132	38	145	26.21	94.16	3	147
+103	P68011	Hemoglobin subunit beta	Ursus maritimus	HBB	131	40	145	27.59	94.16	3	147
+104	P68012	Hemoglobin subunit beta	Ursus thibetanus	HBB	131	40	145	27.59	94.16	3	147
+105	P68013	Hemoglobin subunit beta	Helarctos malayanus	HBB	131	40	145	27.59	94.16	3	147
+106	P02090	Hemoglobin subunit beta	Nannospalax ehrenbergi	HBB	130	41	145	28.28	94.16	3	147
+107	P02084	Hemoglobin subunit beta	Elephas maximus	HBB	129	39	147	26.53	95.45	1	147
+108	P02091	Hemoglobin subunit beta-1	Rattus norvegicus	Hbb	128	41	145	28.28	94.16	3	147
+109	P04244	Hemoglobin subunit beta	Panthera pardus orientalis	HBB	128	40	145	27.59	94.16	3	147
+110	P06635	Hemoglobin subunit alpha	Pongo pygmaeus	HBA1	128	39	148	26.35	96.10	1	148
+111	P07412	Hemoglobin subunit beta-A/B	Felis catus	HBB	128	40	145	27.59	94.16	3	147
+112	P07415	Hemoglobin subunit beta	Trichechus inunguis	HBB	128	38	145	26.21	94.16	3	147
+113	P21201	Hemoglobin subunit beta	Vulpes vulpes	HBB	128	39	145	26.90	94.16	3	147
+114	P21667	Hemoglobin subunit beta	Varecia variegata	HBB	128	37	137	27.01	88.96	11	147
+115	P60524	Hemoglobin subunit beta	Canis lupus familiaris	HBB	128	39	145	26.90	94.16	3	147
+116	P60525	Hemoglobin subunit beta	Canis latrans	HBB	128	39	145	26.90	94.16	3	147
+117	P60526	Hemoglobin subunit beta	Chrysocyon brachyurus	HBB	128	39	145	26.90	94.16	3	147
+118	P10893	Hemoglobin subunit beta	Lutra lutra	HBB	127	39	145	26.90	94.16	3	147
+119	P09909	Hemoglobin subunit beta	Phoca vitulina	HBB	126	39	145	26.90	94.16	3	147
+120	P02055	Hemoglobin subunit beta	Meles meles	HBB	125	38	145	26.21	94.16	3	147
+121	P02085	Hemoglobin subunit beta	Loxodonta africana	HBB	125	38	147	25.85	95.45	1	147
+122	P18990	Hemoglobin subunit beta	Tursiops truncatus	HBB	125	38	145	26.21	94.16	3	147
+123	P68044	Hemoglobin subunit beta	Mustela putorius furo	HBB	125	39	145	26.90	94.16	3	147
+124	P68045	Hemoglobin subunit beta	Mustela putorius	HBB	125	39	145	26.90	94.16	3	147
+125	P68046	Hemoglobin subunit beta	Odobenus rosmarus divergens	HBB	125	39	145	26.90	94.16	3	147
+126	P68047	Hemoglobin subunit beta	Arctocephalus galapagoensis	HBB	125	39	145	26.90	94.16	3	147
+127	Q6H1U7	Hemoglobin subunit beta	Notamacropus eugenii	HBB	125	39	145	26.90	94.16	3	147
+128	P02106	Hemoglobin subunit beta	Macropus giganteus	HBB	124	39	145	26.90	94.16	3	147
+129	P68052	Hemoglobin subunit beta	Pteronura brasiliensis	HBB	124	39	145	26.90	94.16	3	147
+130	P68053	Hemoglobin subunit beta	Martes foina	HBB	124	39	145	26.90	94.16	3	147
+131	P69905	Hemoglobin subunit alpha	Homo sapiens	HBA1	124	39	148	26.35	96.10	1	148
+132	P69906	Hemoglobin subunit alpha	Pan paniscus	HBA1	124	39	148	26.35	96.10	1	148
+133	P69907	Hemoglobin subunit alpha	Pan troglodytes	HBA1	124	39	148	26.35	96.10	1	148
+134	P15449	Hemoglobin subunit beta	Mellivora capensis	HBB	123	39	145	26.90	94.16	3	147
+135	P68226	Hemoglobin subunit beta	Lama glama	HBB	123	38	147	25.85	95.45	1	147
+136	P68227	Hemoglobin subunit beta	Lama vicugna	HBB	123	38	147	25.85	95.45	1	147
+137	P68228	Hemoglobin subunit beta	Vicugna pacos	HBB	123	38	147	25.85	95.45	1	147
+138	P68229	Hemoglobin subunit beta	Lama guanicoe	HBB	123	38	147	25.85	95.45	1	147
+139	P02109	Hemoglobin subunit beta-M	Didelphis virginiana	HBB	122	36	145	24.83	94.16	3	147
+140	P08259	Hemoglobin subunit beta	Mandrillus sphinx	HBB	122	39	145	26.90	94.16	3	147
+141	P23602	Hemoglobin subunit beta	Mustela lutreola	HBB	122	39	145	26.90	94.16	3	147
+142	P41328	Hemoglobin subunit beta	Lynx lynx	HBB	122	39	145	26.90	94.16	3	147
+143	P68230	Hemoglobin subunit beta	Camelus bactrianus	HBB	122	38	145	26.21	94.16	3	147
+144	P68231	Hemoglobin subunit beta	Camelus dromedarius	HBB	122	38	145	26.21	94.16	3	147
+145	Q7M3B8	Hemoglobin subunit alpha-1	Hapalemur griseus	HBA1	122	34	146	23.29	94.81	3	148
+146	Q9XSN3	Hemoglobin subunit alpha-1	Equus quagga burchellii	HBA1	122	40	148	27.03	96.10	1	148
+147	P20855	Hemoglobin subunit beta	Ctenodactylus gundi	HBB	121	38	145	26.21	94.16	3	147
+148	P26916	Hemoglobin subunit beta	Nasua nasua	HBB	121	38	145	26.21	94.16	3	147
+149	Q28932	Hemoglobin subunit beta	Sminthopsis crassicaudata	HBB	121	35	134	26.12	87.01	14	147
+150	P02107	Hemoglobin subunit beta	Osphranter rufus	HBB	120	38	145	26.21	94.16	3	147
+151	P18982	Hemoglobin subunit beta	Ailurus fulgens	HBB	120	38	145	26.21	94.16	3	147
+152	P02026	Hemoglobin subunit beta	Macaca mulatta	HBB	119	38	145	26.21	94.16	3	147
+153	P02049	Hemoglobin subunit beta	Nycticebus coucang	HBB	119	38	145	26.21	94.16	3	147
+154	P02054	Hemoglobin subunit beta	Lemur catta	HBB	119	35	137	25.55	88.96	11	147
+155	P02061	Hemoglobin subunit beta	Talpa europaea	HBB	119	37	134	27.61	87.01	3	136
+156	P68222	Hemoglobin subunit beta	Macaca fuscata fuscata	HBB	119	38	145	26.21	94.16	3	147
+157	P68223	Hemoglobin subunit beta	Macaca fascicularis	HBB	119	38	145	26.21	94.16	3	147
+158	P68224	Hemoglobin subunit beta	Macaca arctoides	HBB	119	38	145	26.21	94.16	3	147
+159	P68225	Hemoglobin subunit beta	Macaca nemestrina	HBB	119	38	145	26.21	94.16	3	147
+160	P02033	Hemoglobin subunit beta	Piliocolobus badius	HBB	118	38	145	26.21	94.16	3	147
+161	P02048	Hemoglobin subunit beta	Loris tardigradus	HBB	118	37	145	25.52	94.16	3	147
+162	P02052	Hemoglobin subunit beta	Tupaia glis	HBB	118	37	145	25.52	94.16	3	147
+163	P02074	Hemoglobin subunit beta-3	Odocoileus virginianus virginianus	HBB	118	38	145	26.21	94.16	3	147
+164	P14526	Hemoglobin subunit beta	Bradypus tridactylus	HBB	118	39	145	26.90	94.16	3	147
+165	P19646	Hemoglobin subunit beta	Paguma larvata	HBB	118	39	145	26.90	94.16	3	147
+166	B2KHZ4	Hemoglobin subunit beta	Rhinolophus ferrumequinum	HBB	117	38	145	26.21	94.16	3	147
+167	D0VX08	Hemoglobin subunit beta	Pteropus vampyrus	HBB	117	38	145	26.21	94.16	3	147
+168	P02028	Hemoglobin subunit beta	Chlorocebus aethiops	HBB	117	38	145	26.21	94.16	3	147
+169	P0CH25	Hemoglobin subunit alpha-1	Capra hircus	HBA1	117	41	151	27.15	96.10	1	148
+170	P14391	Hemoglobin subunit beta	Pteropus alecto	HBB	117	38	145	26.21	94.16	3	147
+171	P15166	Hemoglobin subunit beta	Leptonychotes weddellii	HBB	117	37	145	25.52	94.16	3	147
+172	P18986	Hemoglobin subunit beta	Crocuta crocuta	HBB	117	38	145	26.21	94.16	3	147
+173	P18989	Hemoglobin subunit beta	Procyon lotor	HBB	117	37	145	25.52	94.16	3	147
+174	P21380	Hemoglobin subunit beta	Rangifer tarandus	HBB	117	39	145	26.90	94.16	3	147
+175	Q2KPA3	Hemoglobin subunit beta	Scapanus orarius	HBB	117	36	132	27.27	85.71	3	134
+176	P01959	Hemoglobin subunit alpha	Equus asinus	HBA1	116	39	148	26.35	96.10	1	148
+177	P02035	Hemoglobin subunit beta	Aotus trivirgatus	HBB	116	39	145	26.90	94.16	3	147
+178	P02038	Hemoglobin subunit beta	Saguinus mystax	HBB	116	38	145	26.21	94.16	3	147
+179	P11754	Hemoglobin subunit beta	Cynopterus sphinx	HBB	116	38	145	26.21	94.16	3	147
+180	P11758	Hemoglobin subunit beta	Myotis velifer	HBB	116	36	132	27.27	85.71	3	134
+181	P14392	Hemoglobin subunit beta	Pteropus poliocephalus	HBB	116	38	145	26.21	94.16	3	147
+182	P19885	Hemoglobin subunit beta	Colobus polykomos	HBB	116	38	145	26.21	94.16	3	147
+183	P24660	Hemoglobin subunit beta	Macroderma gigas	HBB	116	37	145	25.52	94.16	3	147
+184	P28781	Hemoglobin subunit beta	Taphozous georgianus	HBB	116	37	145	25.52	94.16	3	147
+185	Q6WN22	Hemoglobin subunit beta	Ateles paniscus	HBB	116	38	145	26.21	94.16	3	147
+186	Q6WN25	Hemoglobin subunit beta	Lagothrix lagotricha	HBB	116	38	145	26.21	94.16	3	147
+187	P02029	Hemoglobin subunit beta	Theropithecus gelada	HBB	115	38	145	26.21	94.16	3	147
+188	P02039	Hemoglobin subunit beta	Leontocebus fuscicollis	HBB	115	37	145	25.52	94.16	3	147
+189	P02050	Hemoglobin subunit beta-1/2	Otolemur crassicaudatus	HBB	115	38	145	26.21	94.16	3	147
+190	P18983	Hemoglobin subunit beta	Ailuropoda melanoleuca	HBB	115	37	145	25.52	94.16	3	147
+191	P19016	Hemoglobin subunit beta	Hippopotamus amphibius	HBB	115	37	145	25.52	94.16	3	147
+192	P23020	Hemoglobin subunit beta	Proteles cristata	HBB	115	38	145	26.21	94.16	3	147
+193	P67821	Hemoglobin subunit beta	Sapajus apella	HBB	115	38	145	26.21	94.16	3	147
+194	Q6WN26	Hemoglobin subunit beta	Aotus azarae	HBB	115	39	145	26.90	94.16	3	147
+195	P02031	Hemoglobin subunit beta	Cercocebus atys	HBB	114	37	145	25.52	94.16	3	147
+196	P02032	Hemoglobin subunit beta	Semnopithecus entellus	HBB	114	38	145	26.21	94.16	3	147
+197	P02053	Hemoglobin subunit beta	Eulemur fulvus fulvus	HBB	114	38	145	26.21	94.16	3	147
+198	P11756	Hemoglobin subunit beta	Tadarida brasiliensis	HBB	114	38	145	26.21	94.16	3	147
+199	P67822	Hemoglobin subunit beta	Cebus capucinus	HBB	114	38	145	26.21	94.16	3	147
+200	Q6WN21	Hemoglobin subunit beta	Callimico goeldii	HBB	114	38	145	26.21	94.16	3	147
+201	P02030	Hemoglobin subunit beta	Papio cynocephalus	HBB	113	38	145	26.21	94.16	3	147
+202	P02075	Hemoglobin subunit beta	Ovis aries	HBB	113	36	145	24.83	94.16	3	147
+203	P09905	Hemoglobin subunit beta-1/2	Physeter macrocephalus	HBB	113	34	134	25.37	87.01	14	147
+204	P11752	Hemoglobin subunit beta	Lyroderma lyra	HBB	113	36	145	24.83	94.16	3	147
+205	P24292	Hemoglobin subunit beta	Echinops telfairi	HBB	113	35	145	24.14	94.16	3	147
+206	Q9TSP1	Hemoglobin subunit beta	Papio anubis	HBB	113	38	145	26.21	94.16	3	147
+207	P02024	Hemoglobin subunit beta	Gorilla gorilla gorilla	HBB	112	37	145	25.52	94.16	3	147
+208	P02025	Hemoglobin subunit beta	Hylobates lar	HBB	112	37	145	25.52	94.16	3	147
+209	P02040	Hemoglobin subunit beta	Cebus albifrons	HBB	112	38	145	26.21	94.16	3	147
+210	P09907	Hemoglobin subunit beta	Rhinoceros unicornis	HBB	112	37	145	25.52	94.16	3	147
+211	P68054	Hemoglobin subunit beta	Leontocebus nigricollis	HBB	112	37	145	25.52	94.16	3	147
+212	P68055	Hemoglobin subunit beta	Saguinus oedipus	HBB	112	37	145	25.52	94.16	3	147
+213	Q6WN20	Hemoglobin subunit beta	Cheracebus torquatus	HBB	112	37	145	25.52	94.16	3	147
+214	Q6WN27	Hemoglobin subunit beta	Pithecia pithecia	HBB	112	38	145	26.21	94.16	3	147
+215	P68232	Hemoglobin subunit beta	Ateles geoffroyi	HBB	111	37	145	25.52	94.16	3	147
+216	P68234	Hemoglobin subunit beta	Ateles belzebuth	HBB	111	37	145	25.52	94.16	3	147
+217	P68871	Hemoglobin subunit beta	Homo sapiens	HBB	111	37	145	25.52	94.16	3	147
+218	P68872	Hemoglobin subunit beta	Pan paniscus	HBB	111	37	145	25.52	94.16	3	147
+219	P68873	Hemoglobin subunit beta	Pan troglodytes	HBB	111	37	145	25.52	94.16	3	147
+220	Q6WN29	Hemoglobin subunit beta	Alouatta belzebul	HBB	111	37	145	25.52	94.16	3	147
+221	Q7M3C2	Hemoglobin subunit beta	Hapalemur griseus	HBB	110	34	137	24.82	88.96	11	147
+222	P02058	Hemoglobin subunit beta	Rousettus aegyptiacus	HBB	109	37	145	25.52	94.16	3	147
+223	P02087	Hemoglobin subunit beta	Dasypus novemcinctus	HBB	109	35	147	23.81	95.45	1	147
+224	P08535	Hemoglobin subunit beta	Lepus europaeus	HBB	109	36	145	24.83	94.16	3	147
+225	P13557	Hemoglobin subunit beta	Carlito syrichta	HBB	109	36	145	24.83	94.16	3	147
+226	Q2KPA4	Hemoglobin subunit beta	Scalopus aquaticus	HBB	109	36	145	24.83	94.16	3	147
+227	P02036	Hemoglobin subunit beta	Saimiri sciureus	HBB	108	36	145	24.83	94.16	3	147
+228	P02051	Hemoglobin subunit beta	Cephalopachus bancanus	HBB	108	36	145	24.83	94.16	3	147
+229	P02073	Hemoglobin subunit beta	Alces alces alces	HBB	108	37	145	25.52	94.16	3	147
+230	P09840	Hemoglobin subunit beta	Macrotus californicus	HBB	108	35	145	24.14	94.16	3	147
+231	P02062	Hemoglobin subunit beta	Equus caballus	HBB	107	37	146	25.34	94.16	3	147
+232	P02066	Hemoglobin subunit beta	Ceratotherium simum	HBB	106	39	146	26.71	94.16	3	147
+233	P14388	Hemoglobin subunit beta	Antrozous pallidus	HBB	106	34	132	25.76	85.71	3	134
+234	P18985	Hemoglobin subunit beta	Mico argentatus	HBB	106	37	145	25.52	94.16	3	147
+235	P67823	Hemoglobin subunit beta	Equus hemionus kulan	HBB	106	37	146	25.34	94.16	3	147
+236	P67824	Hemoglobin subunit beta	Equus zebra	HBB	106	37	146	25.34	94.16	3	147
+237	Q6WN28	Hemoglobin subunit beta	Callithrix jacchus	HBB	106	37	145	25.52	94.16	3	147
+238	P04245	Hemoglobin subunit beta	Tragelaphus strepsiceros	HBB	105	35	145	24.14	94.16	3	147
+239	P18984	Hemoglobin subunit beta	Balaenoptera acutorostrata	HBB	104	35	145	24.14	94.16	3	147
+240	P02072	Hemoglobin subunit beta	Bos grunniens	HBB	103	36	145	24.83	94.16	3	147
+241	P09422	Hemoglobin subunit beta	Bison bonasus	HBB	103	36	145	24.83	94.16	3	147
+242	P02070	Hemoglobin subunit beta	Bos taurus	HBB	102	35	145	24.14	94.16	3	147
+243	P67819	Hemoglobin subunit beta	Bos gaurus frontalis	HBB	100	35	145	24.14	94.16	3	147
+244	P67820	Hemoglobin subunit beta	Bubalus bubalis	HBB	100	35	145	24.14	94.16	3	147
+245	P02076	Hemoglobin subunit beta	Ovis aries musimon	HBB	94	35	145	24.14	94.16	3	147
+246	Q9XSN2	Hemoglobin subunit alpha-1	Equus grevyi	HBA1	89	37	148	25.00	96.10	1	148
+247	P07420	Hemoglobin subunit beta (Fragment)	Dasyurus viverrinus	HBB	64	19	87	21.84	55.84	62	147
+248	P35737	Class II histocompatibility antigen, M beta 1 chain	Mus musculus	H2-DMb1	30	6	13	46.15	8.44	10	22
+249	Q9TT33	Hemoglobin subunit beta (Fragment)	Colobus guereza	HBB	25	8	40	20.00	25.97	108	147
+250	Q9TT34	Hemoglobin subunit beta (Fragment)	Pongo pygmaeus	HBB	22	6	25	24.00	16.23	123	147
