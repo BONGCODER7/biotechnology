@@ -4,7 +4,7 @@ import * as catalogue from '../../server/notes-catalog.mjs';
 
 // The site owner already approved their own Identity account. Store its
 // fingerprint rather than the account ID in this public repository.
-const ownerApproval = '7697dfbba64d4997b1c3f80573a86267edf5b0db9f7064326cd892dadc524b09';
+const ownerApproval = '4b42c179b9cf7ea88647ee5f255eb0998960c491d78a4785a8cc8634a1d4bda8';
 const uuid = /^[a-f\d]{8}(?:-[a-f\d]{4}){3}-[a-f\d]{12}$/i;
 
 function checkExplicitApproval(accountId, list) {
@@ -28,7 +28,7 @@ export default async function handler(request) {
   if (request.method !== 'GET') return reply({ error: 'Method not allowed' }, 405);
   const params = new URL(request.url).searchParams;
   const diagnostic = params.get('status') === '1';
-  const report = (body, status) => reply(diagnostic ? { check: 'notes-access-v2', policy: 'account-grants-v3', ...body } : body, status);
+  const report = (body, status) => reply(diagnostic ? { check: 'notes-access-v2', policy: 'account-grants-v4', ...body } : body, status);
   try {
     const sessionUser = await getUser();
     if (!sessionUser?.id) return report({ error: 'Sign in required' }, 401);
