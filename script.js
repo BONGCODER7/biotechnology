@@ -166,6 +166,7 @@ function initActiveNav() {
    7. NOTES — semester-wise course library (data: notes-data.js)
    Everything Notes-related lives in this section.
 ============================================================ */
+let NOTES_COURSES, NOTES_SEMESTERS, NOTES_CATEGORIES, NOTES_STREAMS, NOTES_RESOURCE_TYPES;
 const NotesLibrary = (() => {
   const DRIVE_HOSTS = ['drive.google.com', 'docs.google.com', 'drive.usercontent.google.com'];
   const ROMAN = { 1: 'I', 2: 'II', 3: 'III', 4: 'IV', 5: 'V', 6: 'VI', 7: 'VII', 8: 'VIII' };
@@ -411,7 +412,10 @@ const NotesLibrary = (() => {
   return { init };
 })();
 
-function initNotes() { NotesLibrary.init(); }
+window.renderPrivateNotes = (payload) => {
+  ({ NOTES_COURSES, NOTES_SEMESTERS, NOTES_CATEGORIES, NOTES_STREAMS, NOTES_RESOURCE_TYPES } = payload);
+  NotesLibrary.init();
+};
 
 /* ============================================================
    8. GALLERY
@@ -671,7 +675,7 @@ function initDarkMode() {
 ============================================================ */
 document.addEventListener('DOMContentLoaded', () => {
   /* Each init runs on its own so one failing section can never block the rest of the site (or the loader). */
-  [initLoader, initDarkMode, initNavbar, initActiveNav, initNotes,
+  [initLoader, initDarkMode, initNavbar, initActiveNav,
    initGallery, initFaculty, initCounters, initBackToTop, initReveal]
     .forEach(fn => { try { fn(); } catch (err) { console.error(`${fn.name} failed:`, err); } });
 });

@@ -1,0 +1,16 @@
+{
+  "name": "rpcau-cbsh-website",
+  "private": true,
+  "scripts": {
+    "build": "node build-notes.mjs"
+  },
+  "dependencies": {
+    "@netlify/identity": "2.0.1"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

@@ -1,31 +1,4 @@
-/**
- * notes-data.js — B.Tech. (Biotechnology) course catalogue + Google Drive resources
- * Source: ICAR Sixth Deans' Committee Report, Vol. 1 — "Semester-Wise Course Distribution"
- *         (PDF pages 4–6, printed pages 577–579) and credit-hour summary tables.
- *
- * HOW TO ADD A GOOGLE DRIVE LINK
- * ------------------------------
- * 1. Find the course in NOTES_COURSES below (search by its title).
- * 2. Put the resource(s) inside its `resources: [ ... ]` array, e.g.
- *
- *      resources: [
- *        { id: 'cell-bio-complete', title: 'Complete Lecture Notes', type: 'notes',
- *          format: 'PDF', description: 'Units 1–5',
- *          driveUrl: 'https://drive.google.com/file/d/XXXXXXXX/view?usp=sharing' }
- *      ]
- *
- *    - `driveUrl` is used exactly as written (never rewritten). Leave it '' to keep a
- *      placeholder that shows as "coming soon" (the course then counts as "partially available"
- *      if other resources are configured).
- *    - `type` is one of: notes | unit | lecture | practical | pyq | revision | other
- *    - Remove a link: delete the resource object (or set driveUrl: '').
- * 3. In Drive, set the file to "Anyone with the link → Viewer" so students are not asked for access.
- *
- * Only drive.google.com / docs.google.com / drive.usercontent.google.com https links are accepted.
- * No course codes are published in the source document, so none are included.
- */
-'use strict';
-
+/* Public curriculum metadata, without private resource URLs. */
 const NOTES_STREAMS = {
   plant:     'Elective I — Plant Biotechnology',
   animal:    'Elective II — Animal Biotechnology',
@@ -78,19 +51,19 @@ const NOTES_COURSES = [
   nc('molecular-biology-sem1', 'Molecular Biology', 1, 'major', '3 (3+0)', {
     resources: [
       { id: 'molecular-biology-notes', title: 'Molecular Biology — Fundamentals', type: 'notes', format: 'PDF',
-        driveUrl: 'https://drive.google.com/drive/folders/1jVygQ1HRIKlzjRyOGGZbfUqAZziZom2q?usp=sharing' }
+        driveUrl: '' }
     ]
   }),
   nc('introductory-cell-biology', 'Introductory Cell Biology', 1, 'major', '3 (3+0)', {
     resources: [
       { id: 'cell-bio-notes', title: 'Complete Lecture Notes', type: 'notes', format: 'PDF',
-        driveUrl: 'https://drive.google.com/drive/folders/1vza7-RW_m3mGLlEbCcuH8KUuug3WgSm3?usp=sharing' }
+        driveUrl: '' }
     ]
   }),
   nc('fundamentals-of-genetics', 'Fundamentals of Genetics', 1, 'major', '3 (3+0)', {
     resources: [
       { id: 'genetics-notes', title: 'Complete Lecture Notes', type: 'notes', format: 'PDF',
-        driveUrl: 'https://drive.google.com/drive/folders/1Mfnnk5vN3KwSlqur3aVjQlq2UYIQ4C-O?usp=sharing' }
+        driveUrl: '' }
     ]
   }),
   nc('basic-math-botany-zoology', 'Basic Mathematics / Basic Botany / Basic Zoology', 1, 'minor', '2 (2+0)', {
@@ -98,40 +71,40 @@ const NOTES_COURSES = [
     note: 'Alternative courses — a student takes one, as per the programme.',
     resources: [
       { id: 'maths-notes', title: 'Complete Lecture Notes', type: 'notes', format: 'PDF',
-        driveUrl: 'https://drive.google.com/drive/folders/1p7FmAfPahpADnE6TwPhCpVfcNDRUYvTr?usp=sharing' }
+        driveUrl: '' }
     ]
   }),
   nc('farming-based-livelihood-systems', 'Farming Based Livelihood Systems', 1, 'mdc', '3 (2+1)', {
     resources: [
       { id: 'farming-notes', title: 'Complete Lecture Notes', type: 'notes', format: 'PDF',
-        driveUrl: 'https://drive.google.com/drive/folders/1-5XlWexljX6HvH85TZq2_qYaS_zdpWnb?usp=sharing' }
+        driveUrl: '' }
     ]
   }),
   nc('ncc-nss-1', 'National Cadet Corps I / National Service Scheme I', 1, 'aec', '1 (0+1)', {
     alternatives: ['National Cadet Corps I', 'National Service Scheme I'], note: 'Alternative courses — NCC or NSS.',
     resources: [
       { id: 'nss-notes', title: 'Complete Lecture Notes', type: 'notes', format: 'PDF',
-        driveUrl: 'https://drive.google.com/drive/folders/1yCdBjENXAtOWGvg5meZn0_7H3jvGYvK5?usp=sharing' }
+        driveUrl: '' }
     ]
   }),
   nc('communication-skills', 'Communication Skills', 1, 'aec', '2 (1+1)', {
     resources: [
       { id: 'communication-notes', title: 'Complete Lecture Notes', type: 'notes', format: 'PDF',
-        driveUrl: 'https://drive.google.com/drive/folders/1Th0l2x_ZqZ5mPlSOczWaRpkV1fS6DWD0?usp=sharing' }
+        driveUrl: '' }
     ]
   }),
   nc('sec1-tissue-animal-cell-culture', 'SEC 1: Practices in Plant Tissue Culture / Practices in Animal Cell Culture', 1, 'sec', '2 (0+2)', {
     kind: 'sec', alternatives: ['Practices in Plant Tissue Culture', 'Practices in Animal Cell Culture'], note: 'Alternative courses.',
     resources: [
       { id: 'tissue-culture-notes', title: 'Complete Lecture Notes', type: 'notes', format: 'PDF',
-        driveUrl: 'https://drive.google.com/drive/folders/1c9es3WR7sj7rlF10irgrMzJK06CKLd6b?usp=sharing' }
+        driveUrl: '' }
     ]
   }),
   nc('sec2-lab-management', 'SEC 2: Laboratory Management and Instrumentation', 1, 'sec', '2 (0+2)', {
     kind: 'sec',
     resources: [
       { id: 'laboratory-notes', title: 'Complete Lecture Notes', type: 'notes', format: 'PDF',
-        driveUrl: 'https://drive.google.com/drive/folders/1qsoFrh8RIOcU9NXHYLs3KVCJJnzfYM_I?usp=sharing' }
+        driveUrl: '' }
     ]
   }),
 
@@ -240,7 +213,7 @@ const NOTES_COURSES = [
 ];
 
 /* Previous Notes-list entries that did not map to an official course (kept out of the catalogue):
-   - "Plant Biotechnology Techniques" (old NO02) — Drive: https://drive.google.com/file/d/1lR133baQujH-kF2t-G29Vyo_WdO6GM8H/view?usp=drive_link
+   - "Plant Biotechnology Techniques" (old NO02) — Drive: [resource omitted]
    Attach it to the matching course above if you want it listed. */
 
 
@@ -252,3 +225,5 @@ const NOTES_SYLLABUS = {"molecular-biology-sem1":[{"objectives":["To study the p
 const NOTES_INFO = {"deeksharambh": {"info": ["Deeksharambh is the induction-cum-foundation course (non-gradial, 2 credit hours). Its activities aim to create a platform for students to:", "Help cultural integration of students from different backgrounds; know the operational framework of the academic process in the university; build life and social skills; develop social awareness, ethics and values, team work, leadership and creativity; and identify traditional values and indigenous cultures.", "The details of activities are decided by the parent university. The structure includes, but is not restricted to: discussions on the university academic framework and interactions with academic and research managers; interaction with alumni, business leaders, prospective employers and achievers; group activities to identify strengths and weaknesses of students; activities to enhance cultural integration; field visits; and sessions on personality development and communication skills."]}, "internship-post-sem2": {"info": ["A 10-week, 10-credit (0+10) industry/institute training or internship taken after Semester II.", "It is a mandatory requirement only for students exiting with the UG-Certificate in Biotechnology. Students advancing to the second year do not take this internship."]}, "internship-post-sem4": {"info": ["A 10-week, 10-credit (0+10) industry/institute training or internship taken after Semester IV.", "It is a mandatory requirement only for students exiting with the UG-Diploma in Biotechnology. Students progressing to the third year do not take this internship."]}, "study-tour": {"info": ["In the fifth semester, students participate in an Educational Tour spanning two weeks (10–14 days), designated as a non-gradial course of 2 credit hours (0+2)."]}, "student-ready": {"info": ["In the eighth semester, Student READY — including in-plant training (RAWE / industry attachment / experiential learning / hands-on training / project work / internship) — is taken up by the students in the area of Plant Biotechnology, Animal Biotechnology, Microbial and Environmental Biotechnology or Bioinformatics.", "Carries 20 credit hours (0+20)."]}};
 
 NOTES_COURSES.forEach(c => { c.syllabus = NOTES_SYLLABUS[c.id] || null; c.info = (NOTES_INFO[c.id] || {}).info || null; });
+
+export { NOTES_COURSES, NOTES_SEMESTERS, NOTES_CATEGORIES, NOTES_STREAMS, NOTES_RESOURCE_TYPES };

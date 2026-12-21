@@ -2192,3 +2192,6 @@ em { font-family: var(--font-h); font-style: italic; color: var(--gold); }
 .nl-syl-src { margin-top: .9rem; font-size: .68rem; font-style: italic; color: var(--muted); }
 [data-theme="dark"] .nl-syl { background: #07102a; border-color: #162040; }
 [data-theme="dark"] .nl-syl summary, [data-theme="dark"] .nl-syl-entry-title { color: var(--gold-light); }
+
+/* Keep the invitation form, account controls and library closed until enabled. */
+#notes [hidden] { display: none !important; }

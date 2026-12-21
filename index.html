@@ -349,10 +349,29 @@
         <div class="section-header">
           <div class="section-tag">Study Resources</div>
           <h2 id="notes-heading" class="section-title">Class Notes &amp; Study Material</h2>
-          <p class="section-subtitle">Explore the complete B.Tech. Biotechnology curriculum semester-wise. Find your course, access study material, and download notes directly from Google Drive.</p>
+          <p class="section-subtitle">Sign in with an approved account to browse the B.Tech. Biotechnology study library.</p>
         </div>
 
-        <div id="notes-library">
+        <div class="contact-form" aria-label="Notes sign-in">
+          <p>Study notes are available by invitation only.</p>
+          <br>
+          <form id="notes-login" hidden>
+            <div class="form-group"><label for="notes-email">Email</label>
+              <input id="notes-email" type="email" autocomplete="username" required></div>
+            <div class="form-group"><label for="notes-password">Password</label>
+              <input id="notes-password" type="password" autocomplete="current-password" required></div>
+            <button class="btn btn--gold" type="submit">Sign in to Notes</button>
+          </form>
+          <form id="notes-invite" hidden>
+            <div class="form-group"><label for="notes-new-password">Choose a password</label>
+              <input id="notes-new-password" type="password" minlength="12" autocomplete="new-password" required></div>
+            <button class="btn btn--gold" type="submit">Accept invitation</button>
+          </form>
+          <p id="notes-auth-status" role="status" aria-live="polite">Checking access…</p>
+          <button id="notes-logout" class="btn btn--gold" type="button" hidden>Sign out</button>
+        </div>
+        <br>
+        <div id="notes-library" hidden>
           <ul class="nl-info" aria-label="Programme information">
             <li><span>Programme</span> B.Tech. Biotechnology</li>
             <li><span>Duration</span> Four years</li>
@@ -635,7 +654,7 @@
       document.body.classList.remove('locked');
     }, 5000);
   </script>
-  <script src="notes-data.js"></script>
   <script src="script.js"></script>
+  <script type="module" src="notes-auth.js"></script>
 </body>
 </html>
