@@ -568,31 +568,6 @@ function initCounters() {
 }
 
 /* ============================================================
-   11. CONTACT FORM
-============================================================ */
-function initContactForm() {
-  const form    = $('#contact-form');
-  const success = $('#form-success');
-
-  form.addEventListener('submit', e => {
-    e.preventDefault();
-    const btn  = form.querySelector('button[type="submit"]');
-    btn.textContent = '⏳ Sending…';
-    btn.disabled = true;
-    setTimeout(() => {
-      btn.textContent = '✅ Message Sent!';
-      success.hidden = false;
-      form.reset();
-      setTimeout(() => {
-        btn.textContent = 'Send Message →';
-        btn.disabled = false;
-        success.hidden = true;
-      }, 5000);
-    }, 1500);
-  });
-}
-
-/* ============================================================
    12. MODAL SYSTEM
 ============================================================ */
 function openModal(id) {
@@ -697,6 +672,6 @@ function initDarkMode() {
 document.addEventListener('DOMContentLoaded', () => {
   /* Each init runs on its own so one failing section can never block the rest of the site (or the loader). */
   [initLoader, initDarkMode, initNavbar, initActiveNav, initNotes,
-   initGallery, initFaculty, initCounters, initContactForm, initBackToTop, initReveal]
+   initGallery, initFaculty, initCounters, initBackToTop, initReveal]
     .forEach(fn => { try { fn(); } catch (err) { console.error(`${fn.name} failed:`, err); } });
 });

@@ -1,15 +1,4 @@
 <!DOCTYPE html>
-<html lang="en">
-
-  <head>
-    <meta charset="UTF-8">
-    <title>Untitled</title>
-    <link rel="stylesheet" href="./style.css">
-
-  </head>
-    
-  <body>
-  <!DOCTYPE html>
 <html lang="en" data-theme="light">
 <head>
   <meta charset="UTF-8" />
@@ -525,32 +514,13 @@
           </div>
         </div>
 
-        <form class="contact-form reveal" id="contact-form" novalidate aria-label="Send a message to CBSH">
-          <h3 class="form-title">Send Us a Message</h3>
-          <div class="form-row">
-            <div class="form-group">
-              <label for="cf-name">Full Name</label>
-              <input type="text" id="cf-name" name="name" placeholder="Dr. / Mr. / Ms. Your Name" required />
-            </div>
-            <div class="form-group">
-              <label for="cf-email">Email Address</label>
-              <input type="email" id="cf-email" name="email" placeholder="your@email.com" required />
-            </div>
-          </div>
+        <div class="contact-form reveal" aria-labelledby="contact-email-title">
+          <h3 class="form-title" id="contact-email-title">Email the Dean’s Office</h3>
           <div class="form-group">
-            <label for="cf-subject">Subject</label>
-            <input type="text" id="cf-subject" name="subject" placeholder="Admission / Research Query / General" />
+            <p>The button opens your email app. Review your message and send it from there.</p>
           </div>
-          <div class="form-group">
-            <label for="cf-message">Message</label>
-            <textarea id="cf-message" name="message" rows="5"
-              placeholder="Write your message here…" required></textarea>
-          </div>
-          <button type="submit" class="btn btn--gold btn--full">Send Message →</button>
-          <p class="form-success" id="form-success" hidden>
-            ✅ Message sent successfully! The Dean's office will respond within 2–3 working days.
-          </p>
-        </form>
+          <a class="btn btn--gold btn--full" href="mailto:dean.fbsh@rpcau.ac.in">Open Email App</a>
+        </div>
 
       </div>
     </section>
@@ -668,8 +638,4 @@
   <script src="notes-data.js"></script>
   <script src="script.js"></script>
 </body>
-</html>
-
-  </body>
-  
 </html>
