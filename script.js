@@ -657,10 +657,56 @@ function initDarkMode() {
 /* ============================================================
    16. INIT
 ============================================================ */
+function initPalette() {
+  const picker = document.getElementById('palette-picker');
+  if (!picker) return;
+  const root = document.documentElement;
+  const trigger = picker.querySelector('summary');
+  const choices = [...picker.querySelectorAll('input[name="site-palette"]')];
+  function syncSelection() {
+    for (const choice of choices) choice.checked = choice.value === root.dataset.palette;
+  }
+  syncSelection();
+  picker.hidden = false;
+  picker.addEventListener('change', (event) => {
+    if (!choices.includes(event.target) || !event.target.checked) return;
+    const palette = event.target.value;
+    root.dataset.palette = palette;
+    try { localStorage.setItem('cbsh_palette', palette); } catch {}
+  });
+  document.addEventListener('pointerdown', (event) => {
+    if (picker.open && !picker.contains(event.target)) picker.open = false;
+  });
+  picker.addEventListener('focusout', (event) => {
+    if (event.relatedTarget && !picker.contains(event.relatedTarget)) picker.open = false;
+  });
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && picker.open) {
+      picker.open = false;
+      trigger.focus();
+    }
+  });
+  window.addEventListener('storage', (event) => {
+    if (event.key !== 'cbsh_palette' && event.key !== null) return;
+    root.dataset.palette = choices.some(choice => choice.value === event.newValue) ? event.newValue : 'orchid';
+    syncSelection();
+  });
+  // Update a cached page after Back/Forward, even if it missed a storage event.
+  window.addEventListener('pageshow', (event) => {
+    if (!event.persisted) return;
+    try {
+      const stored = localStorage.getItem('cbsh_palette');
+      root.dataset.palette = choices.some(choice => choice.value === stored) ? stored : 'orchid';
+    } catch {}
+    syncSelection();
+    picker.open = false;
+  });
+}
+
 document.addEventListener('DOMContentLoaded', () => {
   const section = document.body.dataset.page;
   const feature = { gallery: initGallery, faculty: initFaculty, about: initCounters }[section];
-  [initDarkMode, initNavbar, initBackToTop, initReveal, feature]
+  [initDarkMode, initPalette, initNavbar, initBackToTop, initReveal, feature]
     .filter(Boolean)
     .forEach(fn => { try { fn(); } catch (err) { console.error(fn.name + ' failed:', err); } });
 });

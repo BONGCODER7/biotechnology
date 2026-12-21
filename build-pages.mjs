@@ -71,8 +71,9 @@ export function renderPage(template, id) {
     .replace(/href="#(home|about|departments|notes|gallery|faculty|contact)"/g, (_, target) => 'href="' + pageUrl(target) + '"')
     .replace(/<a href="([^"]+)"\s+class="(nav-link|mobile-link)(?: active)?">/g,
       (_, url, cls) => '<a href="' + url + '" class="' + cls + (url === pageUrl(id) ? ' active" aria-current="page"' : '"') + '>')
-    .replace(/href="style\.css\?v=[^"]+"/, 'href="/style.css?v=illustrated-pages-1"')
+    .replace(/href="style\.css\?v=[^"]+"/, 'href="/style.css?v=studio-palettes-1"')
     .replace(/(src|srcset)="(campus-hero(?:-small)?\.webp|rpcau-emblem\.webp|script\.js|notes-auth\.js)/g, '$1="/$2')
+    .replace(/src="\/script\.js(?:\?[^\"]*)?"/, 'src="/script.js?v=studio-palettes-1"')
     .replace('640w, campus-hero.webp','640w, /campus-hero.webp')
     .replace('<script type="module" src="/notes-auth.js"></script>', id === 'notes' ? '<script type="module" src="/notes-auth.js"></script>' : '');
   return html;

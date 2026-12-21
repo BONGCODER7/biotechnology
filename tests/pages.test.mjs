@@ -23,3 +23,14 @@ test('legacy links and invitations can reach the Notes page', () => {
   assert.match(homepage, /location\.replace\('\/notes\/' \+ location\.search \+ location\.hash\)/);
   assert.match(homepage, /href="\/notes\/"/);
 });
+
+test('all seven pages expose accessible palette choices and versioned assets', () => {
+  for (const id of ['home','about','departments','notes','gallery','faculty','contact']) {
+    const html = renderPage(template, id);
+    assert.match(html, /data-theme="light" data-palette="orchid"/);
+    assert.match(html, /<summary[^>]+aria-label="Choose a color palette"/);
+    assert.deepEqual([...html.matchAll(/name="site-palette" value="([^"]+)"/g)].map(m => m[1]), ['orchid','herbarium','tide']);
+    assert.ok(html.includes('/style.css?v=studio-palettes-1'));
+    assert.ok(html.includes('/script.js?v=studio-palettes-1'));
+  }
+});

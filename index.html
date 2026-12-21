@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en" data-theme="light" data-palette="orchid">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -12,13 +12,21 @@
   <script>
     (() => {
       try { if (localStorage.getItem('cbsh_dark_mode') === 'dark') document.documentElement.dataset.theme = 'dark'; } catch {}
+      try {
+        const palette = localStorage.getItem('cbsh_palette');
+        if (['orchid','herbarium','tide'].includes(palette)) document.documentElement.dataset.palette = palette;
+      } catch {}
       if (location.pathname !== '/' && location.pathname !== '/index.html') return;
-      const section = location.hash.slice(1);
-      if (/(?:^|&)invite_token=/.test(section)) {
-        location.replace('/notes/' + location.search + location.hash);
-      } else if (['about','departments','notes','gallery','faculty','contact'].includes(section)) {
-        location.replace('/' + section + '/' + location.search);
+      function redirectLegacyLink() {
+        const section = location.hash.slice(1);
+        if (/(?:^|&)invite_token=/.test(section)) {
+          location.replace('/notes/' + location.search + location.hash);
+        } else if (['about','departments','notes','gallery','faculty','contact'].includes(section)) {
+          location.replace('/' + section + '/' + location.search);
+        }
       }
+      addEventListener('hashchange', redirectLegacyLink);
+      redirectLegacyLink();
     })();
   </script>
   <link rel="stylesheet" href="style.css?v=campus-modern-1" />
@@ -65,6 +73,30 @@
           <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
           <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
         </button>
+        <details class="palette-picker" id="palette-picker" hidden>
+          <summary class="palette-trigger" aria-label="Choose a color palette" title="Choose a color palette">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18h1.1a1.7 1.7 0 0 0 1.3-2.8 1.5 1.5 0 0 1 1.2-2.5H17a4 4 0 0 0 4-4c0-4.8-4-8.7-9-8.7Z"/><circle cx="7.6" cy="12.4" r="1" fill="currentColor" stroke="none"/><circle cx="10.1" cy="7.8" r="1" fill="currentColor" stroke="none"/><circle cx="15" cy="7.7" r="1" fill="currentColor" stroke="none"/><circle cx="17.4" cy="11.5" r="1" fill="currentColor" stroke="none"/></svg>
+          </summary>
+          <fieldset class="palette-panel">
+            <legend class="palette-legend">Color palette</legend>
+            <p>Pick a palette for light and dark mode.</p>
+            <label class="palette-option">
+              <input type="radio" name="site-palette" value="orchid" checked />
+              <span class="palette-swatches palette-swatches--orchid" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span><strong>Orchid</strong><small>Lavender · peach · violet</small></span>
+            </label>
+            <label class="palette-option">
+              <input type="radio" name="site-palette" value="herbarium" />
+              <span class="palette-swatches palette-swatches--herbarium" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span><strong>Herbarium</strong><small>Sage · ivory · amber</small></span>
+            </label>
+            <label class="palette-option">
+              <input type="radio" name="site-palette" value="tide" />
+              <span class="palette-swatches palette-swatches--tide" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span><strong>Blue Hour</strong><small>Cobalt · mist · coral</small></span>
+            </label>
+          </fieldset>
+        </details>
         <button class="hamburger" id="hamburger" aria-controls="mobile-menu" aria-label="Toggle menu" aria-expanded="false">
           <span></span><span></span><span></span>
         </button>
