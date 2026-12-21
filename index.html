@@ -9,27 +9,22 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&family=Playfair+Display:ital,wght@1,600&display=swap" rel="stylesheet" />
+  <script>
+    (() => {
+      try { if (localStorage.getItem('cbsh_dark_mode') === 'dark') document.documentElement.dataset.theme = 'dark'; } catch {}
+      if (location.pathname !== '/' && location.pathname !== '/index.html') return;
+      const section = location.hash.slice(1);
+      if (/(?:^|&)invite_token=/.test(section)) {
+        location.replace('/notes/' + location.search + location.hash);
+      } else if (['about','departments','notes','gallery','faculty','contact'].includes(section)) {
+        location.replace('/' + section + '/' + location.search);
+      }
+    })();
+  </script>
   <link rel="stylesheet" href="style.css?v=campus-modern-1" />
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to content</a>
-
-  <!-- ======================================================
-       LOADING OVERLAY
-  ====================================================== -->
-   <div id="loading-overlay" class="loading-overlay" aria-hidden="true">
-    <div class="loader-inner">
-      <img
-        src="rpcau-emblem.webp"
-        alt="RPCAU Logo"
-        class="loader-gif"
-      />
-      <p class="loader-college">College of Basic Sciences &amp; Humanities</p>
-      <p class="loader-univ">Dr. Rajendra Prasad Central Agricultural University · Pusa</p>
-      <div class="loader-bar"><div class="loader-bar-fill"></div></div>
-    </div>
-  </div>
-
 
   <!-- BACK TO TOP -->
   <button id="back-to-top" class="back-to-top" aria-label="Back to top">
@@ -616,12 +611,12 @@
       <div class="footer-col">
         <h4 class="footer-col-title">Departments</h4>
         <ul class="footer-links">
-          <li><a href="#">Agri. Biotechnology &amp; Mol. Bio.</a></li>
-          <li><a href="#">Microbiology</a></li>
-          <li><a href="#">Botany &amp; Plant Physiology</a></li>
-          <li><a href="#">Biochemistry</a></li>
-          <li><a href="#">Statistics &amp; Comp. Applications</a></li>
-          <li><a href="#">Bioinformatics</a></li>
+          <li><a href="#departments">Agri. Biotechnology &amp; Mol. Bio.</a></li>
+          <li><a href="#departments">Microbiology</a></li>
+          <li><a href="#departments">Botany &amp; Plant Physiology</a></li>
+          <li><a href="#departments">Biochemistry</a></li>
+          <li><a href="#departments">Statistics &amp; Comp. Applications</a></li>
+          <li><a href="#departments">Bioinformatics</a></li>
         </ul>
       </div>
 
@@ -666,14 +661,6 @@
     </figure>
   </div>
 
-  <script>
-    /* Safety net: the loading screen can never stay on screen for more than 5 seconds. */
-    setTimeout(function () {
-      var o = document.getElementById('loading-overlay');
-      if (o) o.classList.add('hidden');
-      document.body.classList.remove('locked');
-    }, 5000);
-  </script>
   <script src="script.js"></script>
   <script type="module" src="notes-auth.js"></script>
 </body>

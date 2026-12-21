@@ -108,14 +108,6 @@ function lsSet(key, val) {
 /* ============================================================
    3. LOADING OVERLAY
 ============================================================ */
-function initLoader() {
-  const overlay = $('#loading-overlay');
-  document.body.classList.add('locked');
-  setTimeout(() => {
-    overlay.classList.add('hidden');
-    document.body.classList.remove('locked');
-  }, 1900);
-}
 
 /* ============================================================
    4. NAVBAR
@@ -142,25 +134,18 @@ function initNavbar() {
 
   hamburger.addEventListener('click', () => toggleMenu());
   mLinks.forEach(l => l.addEventListener('click', () => toggleMenu(false)));
+  window.addEventListener('pageshow', () => toggleMenu(false));
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && hamburger.classList.contains('open')) {
+      toggleMenu(false);
+      hamburger.focus();
+    }
+  });
 }
 
 /* ============================================================
    5. ACTIVE NAV ON SCROLL
 ============================================================ */
-function initActiveNav() {
-  const sections = $$('section[id]');
-  const navLinks = $$('.nav-link');
-
-  const io = new IntersectionObserver(entries => {
-    entries.forEach(e => {
-      if (e.isIntersecting) {
-        navLinks.forEach(l => l.classList.toggle('active', l.getAttribute('href') === `#${e.target.id}`));
-      }
-    });
-  }, { threshold: 0.3, rootMargin: '-70px 0px -40% 0px' });
-
-  sections.forEach(s => io.observe(s));
-}
 
 /* ============================================================
    7. NOTES — semester-wise course library (data: notes-data.js)
@@ -644,8 +629,7 @@ function initDarkMode() {
   const DARK_KEY = 'cbsh_dark_mode';
 
   /* Apply saved preference immediately (before paint) */
-  const saved = localStorage.getItem(DARK_KEY);
-  if (saved === 'dark') html.setAttribute('data-theme', 'dark');
+  try { if (localStorage.getItem(DARK_KEY) === 'dark') html.setAttribute('data-theme', 'dark'); } catch {}
 
   function updateIcons() {
     const isDark = html.getAttribute('data-theme') === 'dark';
@@ -660,7 +644,7 @@ function initDarkMode() {
   function toggle() {
     const isDark = html.getAttribute('data-theme') === 'dark';
     html.setAttribute('data-theme', isDark ? 'light' : 'dark');
-    localStorage.setItem(DARK_KEY, isDark ? 'light' : 'dark');
+    try { localStorage.setItem(DARK_KEY, isDark ? 'light' : 'dark'); } catch {}
     updateIcons();
   }
 
@@ -674,8 +658,9 @@ function initDarkMode() {
    16. INIT
 ============================================================ */
 document.addEventListener('DOMContentLoaded', () => {
-  /* Each init runs on its own so one failing section can never block the rest of the site (or the loader). */
-  [initLoader, initDarkMode, initNavbar, initActiveNav,
-   initGallery, initFaculty, initCounters, initBackToTop, initReveal]
-    .forEach(fn => { try { fn(); } catch (err) { console.error(`${fn.name} failed:`, err); } });
+  const section = document.body.dataset.page;
+  const feature = { gallery: initGallery, faculty: initFaculty, about: initCounters }[section];
+  [initDarkMode, initNavbar, initBackToTop, initReveal, feature]
+    .filter(Boolean)
+    .forEach(fn => { try { fn(); } catch (err) { console.error(fn.name + ' failed:', err); } });
 });
