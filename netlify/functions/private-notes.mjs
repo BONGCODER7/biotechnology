@@ -11,20 +11,30 @@ const reply = (body, status) => Response.json(body, { status, headers });
 
 export default async function handler(request) {
   if (request.method !== 'GET') return reply({ error: 'Method not allowed' }, 405);
+  const diagnostic = new URL(request.url).searchParams.get('status') === '1';
+  const report = (body, status) => reply(diagnostic ? { check: 'notes-access-v2', ...body } : body, status);
   try {
     const sessionUser = await getUser();
-    if (!sessionUser?.id) return reply({ error: 'Sign in required' }, 401);
+    if (!sessionUser?.id) return report({ error: 'Sign in required' }, 401);
 
     // Only look up the identity associated with the verified session.
     // Check the current role rather than relying on what the session cached.
     const currentUser = await admin.getUser(sessionUser.id);
-    if (currentUser?.id !== sessionUser.id ||
-        !Array.isArray(currentUser.roles) ||
-        !currentUser.roles.includes('notes')) {
-      return reply({ error: 'Notes access required' }, 403);
+    const sameAccount = currentUser?.id === sessionUser.id;
+    const allowed = sameAccount && Array.isArray(currentUser.roles) && currentUser.roles.includes('notes');
+    if (diagnostic) {
+      // The caller may inspect only their own signed-in account status.
+      return report({
+        signedInAs: sessionUser.email ?? null,
+        result: !sameAccount ? 'account-record-mismatch' : allowed ? 'approved' :
+          !Array.isArray(currentUser.appMetadata?.roles) && currentUser.appMetadata?.roles !== undefined
+            ? 'unexpected-role-format' : 'notes-role-not-seen',
+        sessionHasNotesRole: Array.isArray(sessionUser.roles) && sessionUser.roles.includes('notes'),
+      }, allowed ? 200 : 403);
     }
+    if (!allowed) return reply({ error: 'Notes access required' }, 403);
     return reply(catalogue, 200);
   } catch {
-    return reply({ error: 'Notes sign-in unavailable' }, 503);
+    return report({ error: 'Notes sign-in unavailable' }, 503);
   }
 }
