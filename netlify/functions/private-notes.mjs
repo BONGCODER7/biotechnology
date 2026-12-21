@@ -23,14 +23,5 @@ export default async function handler(request) {
   catch { return reply({error:'Notes sign-in unavailable'},503); }
   const status = accessFor(user);
   if (status !== 200) return reply({error:status === 401 ? 'Sign in required' : 'Notes access required'},status);
-  let links;
-  try { links = JSON.parse(process.env.PRIVATE_NOTES_URLS || 'null'); } catch {}
-  if (!links || typeof links !== 'object' || Array.isArray(links)) return reply({error:'Notes resources not configured'},503);
-  return reply({...catalogue, NOTES_COURSES: catalogue.NOTES_COURSES.map(course => ({
-    ...course, resources: course.resources.map(resource => ({
-      ...resource,
-      driveUrl: validDriveLink(Object.hasOwn(links, course.id + ':' + resource.id)
-        ? links[course.id + ':' + resource.id] : '')
-    }))
-  }))},200);
+  return reply(catalogue, 200);
 }
