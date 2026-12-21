@@ -371,6 +371,36 @@
           <button id="notes-logout" class="btn btn--gold" type="button" hidden>Sign out</button>
         </div>
         <br>
+        <details class="contact-form" id="notes-request-panel">
+          <summary><strong>Request Notes access</strong></summary>
+          <br>
+          <p>New here? Send your details for review. If approved, you’ll receive an email invitation to set up your Notes account.</p>
+          <br>
+          <form id="notes-request" name="notes-access-request" method="POST" data-netlify="true" netlify-honeypot="leave-empty" aria-describedby="notes-request-privacy" hidden>
+            <p hidden><label>Leave this blank <input name="leave-empty" tabindex="-1" autocomplete="off"></label></p>
+            <div class="form-group"><label for="request-full-name">Full name</label>
+              <input id="request-full-name" name="name" type="text" autocomplete="name" maxlength="120" required></div>
+            <div class="form-group"><label for="request-roll-number">Roll number</label>
+              <input id="request-roll-number" name="roll-number" type="text" autocomplete="off" maxlength="60" required></div>
+            <div class="form-group"><label for="request-email">Email</label>
+              <input id="request-email" name="email" type="email" autocomplete="email" maxlength="254" required></div>
+            <p id="notes-request-privacy">The site owner uses these details to review your request and contact you about Notes access. Don’t include a password.</p>
+            <br>
+            <button class="btn btn--gold" type="submit">Send access request</button>
+          </form>
+          <p id="notes-request-offline">The request form is unavailable right now. Please check back later.</p>
+        </details>
+        <script>
+          (() => {
+            const requestForm = document.getElementById('notes-request');
+            const detected = requestForm.querySelector('input[type="hidden"][name="form-name"]');
+            if (detected && detected.value === 'notes-access-request') {
+              requestForm.hidden = false;
+              document.getElementById('notes-request-offline').hidden = true;
+            }
+          })();
+        </script>
+        <br>
         <div id="notes-library" hidden>
           <ul class="nl-info" aria-label="Programme information">
             <li><span>Programme</span> B.Tech. Biotechnology</li>
