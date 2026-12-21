@@ -26,8 +26,9 @@ const reply = (body, status) => Response.json(body, { status, headers });
 
 export default async function handler(request) {
   if (request.method !== 'GET') return reply({ error: 'Method not allowed' }, 405);
-  const diagnostic = new URL(request.url).searchParams.get('status') === '1';
-  const report = (body, status) => reply(diagnostic ? { check: 'notes-access-v2', policy: 'account-grants-v2', ...body } : body, status);
+  const params = new URL(request.url).searchParams;
+  const diagnostic = params.get('status') === '1';
+  const report = (body, status) => reply(diagnostic ? { check: 'notes-access-v2', policy: 'account-grants-v3', ...body } : body, status);
   try {
     const sessionUser = await getUser();
     if (!sessionUser?.id) return report({ error: 'Sign in required' }, 401);
@@ -44,11 +45,14 @@ export default async function handler(request) {
       // The caller may inspect only their own signed-in account status.
       return report({
         signedInAs: sessionUser.email ?? null,
+        // Only an explicitly requested self-check may return the caller's
+        // verified Identity ID. Never return a different account's ID.
+        ...(params.get('account') === '1' && sameAccount && grant.id ? { accountId: grant.id } : {}),
         result: !sameAccount ? 'account-record-mismatch' : allowed ? 'approved' :
           !Array.isArray(currentUser.appMetadata?.roles) && currentUser.appMetadata?.roles !== undefined
             ? 'unexpected-role-format' : 'notes-role-not-seen',
         // A short reason distinguishes a mismatched Identity ID from a
-        // deployment configuration override without returning any IDs or role lists.
+        // deployment configuration override without returning role lists.
         supportCode: allowed ? 'OK' : !sameAccount ? 'G1' : grant.id === null ? 'G2' :
           list !== undefined ? grant.matchesInitial ? 'G3' : 'G4' :
           grant.matchesInitial ? 'G5' : 'G6',
