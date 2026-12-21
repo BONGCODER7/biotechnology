@@ -2,10 +2,52 @@ import { acceptInvite, handleAuthCallback, login, logout } from '@netlify/identi
 const el = id => document.getElementById(id);
 const signIn = el('notes-login'), invite = el('notes-invite'), signOut = el('notes-logout');
 const status = el('notes-auth-status'), library = el('notes-library');
+const link = el('notes-link-account'), managePanel = el('notes-manage-panel');
+const manage = el('notes-manage'), manageStatus = el('notes-manage-status');
 let inviteToken, pending = false;
+
+async function changeAccess(action, email) {
+  const response = await fetch('/.netlify/functions/private-notes', {
+    method: 'POST', cache: 'no-store', credentials: 'same-origin',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ action, email }),
+  });
+  const details = await response.json();
+  if (!response.ok) throw Error(details.error || 'The change could not be saved.');
+  return details;
+}
+
+link.addEventListener('click', async () => {
+  link.disabled = true;
+  try {
+    const result = await changeAccess('link');
+    if (result.state === 'approved') await checkAccess();
+    else status.textContent = 'Account linked. The site owner still needs to approve your access.';
+  } catch (error) { status.textContent = error.message || 'Could not link your account.'; }
+  finally { link.disabled = false; }
+});
+
+manage.addEventListener('submit', async event => {
+  event.preventDefault();
+  const action = event.submitter?.value;
+  if (!['approve', 'revoke', 'reset'].includes(action)) return;
+  const email = el('notes-student-email').value.trim();
+  const buttons = [...manage.querySelectorAll('button')];
+  if (buttons.some(button => button.disabled)) return;
+  buttons.forEach(button => { button.disabled = true; });
+  manageStatus.textContent = 'Saving…';
+  try {
+    await changeAccess(action, email);
+    manageStatus.textContent = action === 'approve' ?
+      'Access approved. The student can open Notes now.' : action === 'revoke' ?
+      'Access revoked for this linked account.' : 'Link reset. The student can link their new account for review.';
+  } catch (error) { manageStatus.textContent = error.message || 'Could not save the change.'; }
+  finally { buttons.forEach(button => { button.disabled = false; }); }
+});
 
 async function checkAccess() {
   const response = await fetch('/.netlify/functions/private-notes', {cache:'no-store', credentials:'same-origin'});
+  link.hidden = managePanel.hidden = true;
   if (response.status === 401) {
     invite.hidden = true;
     signIn.hidden = false;
@@ -14,7 +56,7 @@ async function checkAccess() {
   }
   if (response.status === 403) {
     signIn.hidden = invite.hidden = true;
-    signOut.hidden = false;
+    signOut.hidden = link.hidden = false;
     status.textContent = 'This account has not been granted Notes access.';
     try {
       const check = await fetch('/.netlify/functions/private-notes?status=1', {
@@ -42,6 +84,7 @@ async function checkAccess() {
   window.renderPrivateNotes(await response.json());
   signIn.hidden = invite.hidden = true;
   signOut.hidden = library.hidden = false;
+  managePanel.hidden = response.headers.get('X-Notes-Owner') !== '1';
   status.textContent = 'Signed in to Notes.';
 }
 
@@ -79,7 +122,7 @@ submit(invite, async () => {
 }, 'Could not accept this invitation. Ask the site owner to reissue it.');
 signOut.addEventListener('click', async () => {
   signOut.disabled = true;
-  library.hidden = true;
+  library.hidden = managePanel.hidden = link.hidden = true;
   try { await logout(); location.reload(); }
   catch { status.textContent = 'Could not sign out. Try again before leaving a shared device.'; signOut.disabled = false; }
 });

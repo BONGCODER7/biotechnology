@@ -368,8 +368,23 @@
             <button class="btn btn--gold" type="submit">Accept invitation</button>
           </form>
           <p id="notes-auth-status" role="status" aria-live="polite">Checking access…</p>
+          <button id="notes-link-account" class="btn btn--gold" type="button" hidden>Link my account for approval</button>
           <button id="notes-logout" class="btn btn--gold" type="button" hidden>Sign out</button>
         </div>
+        <br>
+        <details class="contact-form" id="notes-manage-panel" hidden>
+          <summary><strong>Manage Notes access</strong></summary>
+          <br>
+          <p>After a student accepts your invitation and links their account, enter the email you approved.</p>
+          <form id="notes-manage">
+            <div class="form-group"><label for="notes-student-email">Student email</label>
+              <input id="notes-student-email" type="email" maxlength="254" required></div>
+            <button class="btn btn--gold" name="action" value="approve" type="submit">Approve access</button>
+            <button class="btn" name="action" value="revoke" type="submit">Revoke access</button>
+            <button class="btn" name="action" value="reset" type="submit">Reset revoked link</button>
+          </form>
+          <p id="notes-manage-status" role="status" aria-live="polite"></p>
+        </details>
         <br>
         <details class="contact-form" id="notes-request-panel">
           <summary><strong>Request Notes access</strong></summary>
