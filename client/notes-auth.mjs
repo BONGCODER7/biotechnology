@@ -16,6 +16,26 @@ async function checkAccess() {
     signIn.hidden = invite.hidden = true;
     signOut.hidden = false;
     status.textContent = 'This account has not been granted Notes access.';
+    try {
+      const check = await fetch('/.netlify/functions/private-notes?status=1', {
+        cache: 'no-store', credentials: 'same-origin',
+      });
+      const details = await check.json();
+      if (details.check !== 'notes-access-v2') return;
+      if (check.ok && details.result === 'approved') {
+        status.textContent = 'Your Notes access is approved. Refresh the page to load the library.';
+        return;
+      }
+      const messages = {
+        'notes-role-not-seen': 'Netlify did not return the Notes role for this account. (N1)',
+        'unexpected-role-format': 'Netlify returned the Notes permission in an unexpected format. (N2)',
+        'account-record-mismatch': 'Netlify could not match your sign-in to an account record. (N3)',
+      };
+      const reason = Object.hasOwn(messages, details.result) ? messages[details.result] :
+        check.status === 401 ? 'Your session ended. Sign in again. (N4)' : 'The permission check could not finish. (N5)';
+      const account = typeof details.signedInAs === 'string' ? `Signed in as ${details.signedInAs}. ` : '';
+      status.textContent = account + reason;
+    } catch { /* Leave the original denial visible if the status check is down. */ }
     return;
   }
   if (!response.ok) throw Error('Notes unavailable');
